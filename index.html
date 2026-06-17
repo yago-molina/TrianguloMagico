@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Triangulos Mágicos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo-area">
+      <div class="logo-triangulo"></div>
+      <div>
+        <h1>Triângulos</h1>
+        <p>Enciclopédia Matemática</p>
+      </div>
+    </div>
+
+    <nav class="menu" id="menu">
+      <a href="#inicio">Início</a>
+      <a href="#lados">Por lados</a>
+      <a href="#agunlos">Por ângulos</a>
+      <a href="#formulas">Fórmulas</a>
+      <a href="#feedback">Feedback</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-texto">
+        <h2>Triângulos</h2>
+        <p>
+          Bem-vindo à página sobre triângulos! Aqui você
+          vai encontrar tudo o que precisa saber sobre os
+          tipos de triângulos e suas principais fórmulas.
+        </p>
+      </div>
+
+      <div class="desenho-principal">
+        <span class="letra a">A</span>
+        <span class="letra b">B</span>
+        <span class="letra c">C</span>
+        <div class="triangulo-grande"></div>
+      </div>
+    </section>
+
+    <section class="area-pesquisa">
+      <h2>Pesquisar conteúdo</h2>
+      <div class="campo-pesquisa">
+        <input type="text" id="pesquisa" placeholder="Digite: lados, ângulos, área..." />
+        <button id="btn-pesquisar">Pesquisar</button>
+      </div>
+      <p id="resultadoPesquisa"></p>
+    </section>
+
+    <section class="conteudo">
+      <article class="card card-verde" id="lados">
+        <h2>1. Classificação por Lados</h2>
+        <p>Os triângulos podem ser classificados de acordo com a medida de seus lados.</p>
+
+        <div class="tipo-triangulo">
+          <div class="triangulo equilatero"></div>
+          <div>
+            <h3>Equilátero</h3>
+            <p>Possui os três lados iguais.</p>
+          </div>
+        </div>
+
+        <div class="tipo-triangulo">
+          <div class="triangulo isosceles"></div>
+          <div>
+            <h3>Isósceles</h3>
+            <p>Possui dois lados iguais.</p>
+          </div>
+        </div>
+
+        <div class="tipo-triangulo">
+          <div class="triangulo escaleno"></div>
+          <div>
+            <h3>Escaleno</h3>
+            <p>Possui os três lados diferentes.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="card card-laranja" id="angulos">
+        <h2>2. Classificação por Ângulos</h2>
+        <p>Também é possível classificar triangulos pela medida dos seus ângulos</p>
+
+        <div class="tipo-triangulo">
+          <div class="triangulo acutangulo"></div>
+          <div>
+            <h3>Acutângulo</h3>
+            <p>Possui três ângulos agudos, menores que 90°.</p>
+          </div>
+        </div>
+
+        <div class="tipo-triangulo">
+          <div class="triangulo retangulo"></div>
+          <div>
+            <h3>Retângulo</h3>
+            <p>Possui um ângulo reto, igual a 90°</p>
+          </div>
+        </div>
+
+        <div class="tipo-triangulo">
+          <div class="triangulo obtusangulo"></div>
+          <div>
+            <h3>Obtusângulo</h3>
+            <p>Possui um ângulo obtuso, maior que 90°</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="card card-azul" id="formulas">
+        <h2>3. Fórmulas Básicas</h2>
+        <p>As fórmulas mais usadas envolvem o perímetro e a área do triângulo</p>
+
+        <div class="formula">
+          <h3>Perímetro</h3>
+          <p>P = a + b + c</p>
+          <small>Some todos os lados do triângulo.</small>
+        </div>
+
+        <div class="formula">
+          <h3>Soma dos ângulos internos</h3>
+          <p>180°</p>
+          <small>A soma dos três ângulos internos sempre será 180°</small>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="rodape" id="feedback">
+    <section class="feedback">
+      <h2>Deixe seu feedback</h2>
+      <p>Seu feeedback é impotante para conseguirmos melhorar o nosso material</p>
+
+      <form id="formFeedback">
+        <div class="grupo-formulario">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" placeholder="Seu nome" required />
+        </div>
+
+        <div class="grupo-formulario">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" placeholder="seu@email.com" required />
+        </div>
+
+        <div class="grupo-formulario grupo-mensagem">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" placeholder="Digite sua mensagem..." required></textarea>
+        </div>
+
+        <button type="submit">Enviar</button>
+      </form>
+
+      <p id="mensagemFeedback"></p>
+    </section>
+
+    <div class="creditos">
+      <p>© 2026 - Triangulos Magicos</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
